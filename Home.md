@@ -1,4 +1,4 @@
-![](https://img.shields.io/powershellgallery/v/TMF.svg?label=TMF)
+![](./assets/images/logo.png)
 
 Tenant Management Framework <!-- omit in toc -->
 ===========================
