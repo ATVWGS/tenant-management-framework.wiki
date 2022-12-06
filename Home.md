@@ -1,5 +1,3 @@
-![](./assets/images/logo.png)
-
 Tenant Management Framework <!-- omit in toc -->
 ===========================
 
