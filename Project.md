@@ -23,4 +23,7 @@ configurations
 adding a source control
 - Enables staging concept
 - Less prone to human error
-- Increased efficiencyr
+- Increased efficiency
+
+## How to contribute
+To contribute to this project, create a pull request to the latest prepare-version branch. The team will perform a review manually and assuming and when everything is good PR will be approved to this release branch.
