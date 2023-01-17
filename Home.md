@@ -1,5 +1,15 @@
 Tenant Management Framework <!-- omit in toc -->
 ===========================
+<div class="warning" style='padding:0.1em; background-color:#E9D8FD; color:#69337A'>
+<span>
+<p style='margin-top:1em; text-align:center'>
+<b>Documentation</b></p>
+<p style='margin-left:1em;'>
+Please note that documentation is in the process of being migrated from the Readme.md to GitHub Wiki. Please refer to Readme.md first at this stage.
+</p>
+<p style='margin-bottom:1em; margin-right:1em; text-align:right; font-family:Georgia'> <b>- Gary Provost</b> <i>(100 Ways to Improve Your Writing, 1985)</i>
+</p></span>
+</div>
 
 ![GitHub](https://img.shields.io/github/license/ATVWGS/tenant-management-framework)
 [![TMF](https://img.shields.io/powershellgallery/v/TMF.svg?label=TMF)](https://www.powershellgallery.com/packages/TMF/)
