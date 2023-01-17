@@ -35,10 +35,10 @@ You can also use *Get-TmfRequiredScope* to get the required scopes and combine i
 PS> Connect-MgGraph -Scopes (Get-TmfRequiredScope -All)
 ```
 
-## 2.4. Configurations
+## Configurations
 A Tenant Management Framework configuration is a collection of resource definition files in a predefined folder structure. The definition files describe instances of different resource types (eg. Groups, Conditional Access Policies, Named Locations) in the [JavaScript Object Notation (.json)](https://de.wikipedia.org/wiki/JavaScript_Object_Notation). 
 
-### 2.4.1. configuration.json
+### configuration.json
 Configurations always contain a *configuration.json* file at the root level. This file contains the properties that describe a configuration and is automatically created when using [*New-TmfConfiguration*](#323-how-can-i-create-a-configuration).
 
 ```json
@@ -61,7 +61,7 @@ Configurations always contain a *configuration.json* file at the root level. Thi
 | Weight       | When activating multiple configurations, the configuration with the highest weight is loaded last. This means that a resource definition will be overwriten, if the last configuration contains a definition with the same displayName.
 | Prerequisite | With this setting you can define a relationship to an another configuration by the configuration name. For example when a configurations requires a baseline configuration. It is also possible to allow different configurations as prerequisite using an OR-operator. This can be helpful when the target tenants are slightly different. For example: TenantConfig1 || TenantConfig2 || TenantConfig3
 
-#### 2.4.1.1. Prerequisite OR-operator example
+#### Prerequisite OR-operator example
 
 ```json
 {
@@ -76,7 +76,7 @@ Configurations always contain a *configuration.json* file at the root level. Thi
 }
 ```
 
-### 2.4.2. Folder structure
+### Folder structure
 For each supported resource type there is a subfolder. These subfolders always contain an empty .json file and example.md. 
 
 The empty *.json* file is used to define resource instances. As an example a resource instance can be the definition of an Azure AD Security group or a Conditional Access policy. You can place multiple *.json* in a single resource type subfolder. By creating multiple *.json* files it is possible to structure resource definitions in a understandable way.
