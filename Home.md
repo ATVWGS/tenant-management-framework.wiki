@@ -1,7 +1,7 @@
 Tenant Management Framework <!-- omit in toc -->
 ===========================
 
-> **Note**
+> [!WARNING]
 > Please note that documentation is in the process of being migrated from the Readme.md to GitHub Wiki. Please refer to Readme.md first at this stage.
 
 
