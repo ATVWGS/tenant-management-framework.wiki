@@ -36,7 +36,7 @@ With TMF version 1.6.2268-preview it was necessary to switch from the standard b
                 "reviewers":[
                     {
                         "type":"singleUser",
-                        "reference":"max.mustermann@tmacdev.onmicrosoft.com",
+                        "reference":"foo.bar@tenant.onmicrosoft.com",
                         "isBackup":false
                     },
                     {
@@ -60,7 +60,7 @@ With TMF version 1.6.2268-preview it was necessary to switch from the standard b
                         "primaryApprovers":[
                             {
                                 "type":"singleUser",
-                                "reference":"johannes.seitle@tmacdev.onmicrosoft.com",
+                                "reference":"foo.bar@tenant.onmicrosoft.com",
                                 "isBackup":false
                             }
                         ]
@@ -73,7 +73,7 @@ With TMF version 1.6.2268-preview it was necessary to switch from the standard b
                 "allowedRequestors":[
                     {
                         "type":"singleUser",
-                        "reference":"max.mustermann@tmacdev.onmicrosoft.com",
+                        "reference":"foo.bar@tenant.onmicrosoft.com",
                         "isBackup":false
                     }
                 ]
