@@ -83,7 +83,7 @@ With TMF version 1.6.2268-preview it was necessary to switch from the standard b
 }   
 ```
 
-### v1.0 enpoint definition:
+### v1.0 endpoint definition:
 ```json
 {	
     "displayName":  "Sample package",
